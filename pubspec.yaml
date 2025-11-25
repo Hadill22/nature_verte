@@ -1,0 +1,78 @@
+name: nature_verte
+description: Une application éducative pour enfants sur la protection de l'environnement
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  provider: ^6.1.1
+
+  # Local Storage
+  shared_preferences: ^2.2.2
+
+  # HTTP Requests (pour le chatbot)
+  http: ^1.1.0
+
+  # Internationalization
+  flutter_localizations:
+    sdk: flutter
+
+  # Icons iOS
+  cupertino_icons: ^1.0.2
+
+  # Animations avancées (optionnel)
+  lottie: ^2.7.0
+
+  # Vibration (optionnel)
+  vibration: ^1.7.5
+
+  # Confetti animations (optionnel)
+  confetti: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/fonts/
+    - assets/animations/
+    - assets/sounds/
+    - assets/lottie/
+
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+        - asset: assets/fonts/Cairo-Bold.ttf
+          weight: 700
+    - family: GameFont
+      fonts:
+        - asset: assets/fonts/GameFont-Regular.ttf
+        - asset: assets/fonts/GameFont-Bold.ttf
+          weight: 700
+
+  shaders:
+    - shaders/shader1.frag
+    - shaders/shader2.frag
+
+# Configuration pour la génération de code
+flutter_intl:
+  enabled: true
+
+# Configuration des plateformes
+module:
+  androidX: true
+  androidPackage: com.example.nature_verte
+  iosBundleIdentifier: com.example.nature_verte
